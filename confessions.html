@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Sermons on the Reformed standards — Midwest Network Sermons (ARC)</title>
+<style>
+:root{--bg:#f8f6f2;--card:#fffefc;--ink:#2a2420;--muted:#6a6058;--line:#e6ddd2;--accent:#1f5a7a;--soft:#dceaf2;--link:#18506e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--link)}
+header.site{background:linear-gradient(135deg,#3a2a3f,#1f5a7a 60%,#2e7fa8);color:#fff;padding:24px 20px 20px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}header.site .wrap{padding:0}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+h1{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:600;font-size:clamp(1.4rem,3.2vw,2.1rem);margin:0 0 8px;line-height:1.2}
+header.site a{color:#fff}.back{display:inline-block;margin-top:6px;padding:8px 0;font-size:.95rem}
+.stats{font-size:.92rem;opacity:.95}
+main{padding:18px 0 40px}h2{font-family:Georgia,serif;font-size:1.2rem;margin:20px 0 10px;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.ctl label{font-size:.92rem;display:flex;align-items:center;gap:8px;min-height:44px;min-width:0;max-width:100%}
+.ctl select{flex:1;min-width:0;width:100%}
+.ctl input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
+select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);min-height:44px;max-width:100%}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+.grid.ch{grid-template-columns:repeat(auto-fill,minmax(58px,1fr))}
+.grid.ch .wide{grid-column:span 2}
+.pb{font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:6px 4px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);text-align:center;line-height:1.2}
+.pb .pl{font-size:.92rem;font-weight:600}.pb .pn{font-size:.74rem;color:var(--muted)}
+.pb:disabled{opacity:.38;cursor:default}
+.pb.on{background:var(--accent);border-color:var(--accent);color:#fff}.pb.on .pn{color:#fff}
+.pb.wide{width:100%}#oth .pb{max-width:340px;flex-direction:row;gap:8px}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d9a05b;outline-offset:2px}
+.sub{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 8px}
+.rtop{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:.84rem;color:var(--muted)}.rd{font-variant-numeric:tabular-nums}
+.rt{font-weight:600;margin:2px 0;overflow-wrap:anywhere}.rm{font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+.hint{color:var(--muted);font-size:.92rem}
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+button.more{font:inherit;cursor:pointer;width:100%;min-height:48px;border-radius:10px;border:1px solid var(--accent);background:#fff;color:var(--accent);margin:6px 0}
+footer{color:var(--muted);font-size:.82rem;text-align:center;padding:10px 20px 30px}
+@media (max-width:700px){.wrap{padding:0 12px}.grid{grid-template-columns:repeat(3,1fr)}.grid.ch{grid-template-columns:repeat(5,1fr)}}
+
+.det{margin-left:8px;font-size:.78rem;font-weight:600;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.nav a{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;text-decoration:none;font-size:.9rem;font-weight:600;min-height:40px}
+.nav a.cur{background:#fff;color:var(--accent)}
+.plist{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.pitem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.pitem .n{font-size:.8rem;color:var(--muted);white-space:nowrap;text-align:right}
+.pitem:hover{border-color:var(--accent)}
+.kv{color:var(--muted);font-size:.9rem;margin:3px 0}
+.kv b{color:var(--ink)}
+input.q{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;min-height:44px;width:100%;background:#fff;color:var(--ink)}
+.ev{font-size:.8rem;color:var(--muted);font-style:italic;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:6px}
+.links a{margin-right:14px;display:inline-block;padding:8px 0}
+table.tbl{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.tbl th,table.tbl td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.tbl th{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+table.tbl td.num,table.tbl th.num{text-align:right;white-space:nowrap}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rch a{color:inherit}
+details.tx{margin-top:6px}
+details.tx>summary{cursor:pointer;color:var(--link);font-weight:600;display:inline-block;min-height:32px;padding:4px 0}
+.txbody{white-space:pre-wrap;max-height:420px;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:6px;font-size:.88rem;line-height:1.55;overflow-wrap:anywhere}
+.txnote{font-size:.78rem;color:var(--muted);margin-top:4px}
+.txbody a.tl{color:inherit;text-decoration:none;border-radius:3px;-webkit-tap-highlight-color:rgba(138,90,43,.18)}
+.txbody a.tl:hover,.txbody a.tl:focus-visible{background:var(--soft);text-decoration:underline dotted}
+.txbody .tsb{display:inline-block;font-size:.72rem;font-weight:700;color:var(--accent);background:var(--soft);border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+.ser{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:8px 0}
+.ser>summary{cursor:pointer;padding:10px 12px;min-height:44px;display:flex;flex-direction:column;gap:2px}
+.ser>summary .rm{font-size:.82rem}
+.sl{margin:0;padding:4px 12px 12px 30px}
+.sl li{padding:5px 0;border-top:1px solid var(--line)}
+.sl .rd{display:inline-block;min-width:5.6rem;color:var(--muted);font-size:.8rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tabs .pb{flex:1 1 150px;min-height:52px}
+.grid.hd{grid-template-columns:repeat(auto-fill,minmax(54px,1fr))}
+.grid.hd .wide{grid-column:span 2}
+@media (max-width:700px){.grid.hd{grid-template-columns:repeat(5,1fr)}.plist{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<p class="eyebrow">Sermon Archive · Midwest Network</p>
+<h1>Sermons on the Reformed standards</h1>
+<div class="stats"><b>55</b> sermons name a Reformed standard &middot; Heidelberg Catechism <b>26</b> &middot; Belgic Confession <b>22</b> &middot; Canons of Dort <b>7</b></div>
+<a class="back" href="./">← Back to the sermon archive</a>
+<nav class="nav" aria-label="Archive pages"><a href="passages.html">Bible passages</a><a href="preachers.html">Preachers</a><a href="churches.html">Churches</a><a href="series.html">Series</a><a href="confessions.html" class="cur" aria-current="page">Reformed standards</a><a href="songs.html">Songs</a><a href="calendar.html">Calendar</a></nav>
+</div></header>
+<main class="wrap">
+<h2>Regular sermons by church</h2>
+<div class="tw"><table class="tbl"><thead><tr><th>Church</th><th class="num">Heidelberg</th><th class="num">Belgic</th><th class="num">Dort</th></tr></thead><tbody><tr><td>Ramsey Reformed Church</td><td class="num">17</td><td class="num">21</td><td class="num">—</td></tr><tr><td>Grace Reformed Church (Corsica)</td><td class="num">—</td><td class="num">—</td><td class="num">7</td></tr><tr><td>First Reformed Church (Sibley)</td><td class="num">4</td><td class="num">—</td><td class="num">—</td></tr><tr><td>First Reformed Church (Rock Rapids)</td><td class="num">2</td><td class="num">—</td><td class="num">—</td></tr><tr><td>Salem Reformed Church</td><td class="num">2</td><td class="num">—</td><td class="num">—</td></tr><tr><td>Bethel Reformed Church (Brandon)</td><td class="num">1</td><td class="num">—</td><td class="num">—</td></tr><tr><td>Chancellor Reformed Church</td><td class="num">—</td><td class="num">1</td><td class="num">—</td></tr></tbody></table></div>
+<div class="card ctl" role="group" aria-label="Filters" style="margin-top:16px">
+<label for="chsel" style="gap:8px">Church <select id="chsel"><option value="">All churches</option></select></label>
+<label for="incl"><input type="checkbox" id="incl"> Include upcoming &amp; other uploads</label>
+</div>
+<div class="psq" id="psq" hidden></div>
+<div class="tabs" id="tabs" role="tablist"></div>
+<section id="grid"></section>
+<section id="results" aria-live="polite"></section>
+</main>
+<footer>Only explicit references in a sermon’s title, scripture/notes or description are counted (for example “Lord’s Day 12”, “Heidelberg Catechism”, “Belgic Confession, Articles 3–6”). A Lord’s Day is never guessed from a scripture passage, and transcripts are not used to build this index. A sermon that names a standard without a number is listed under “unnumbered”. None found yet for: Belhar Confession; Great Lakes Catechism. <a class="corr" href="correction.html" rel="nofollow">Send a correction</a> · <a class="sugg" href="suggest.html" rel="nofollow">Suggest a feature</a> · <a class="howto" href="https://ctg-1987.github.io/how-to.html">How to use this site</a></footer>
+<script>var D={"c":["First Reformed Church (Sheldon)","First Reformed Church (Rock Valley)","The Broken Church","First Reformed Church (Sibley)","First Reformed Church (Rock Rapids)","Archer Reformed Church","First Reformed Church (Baldwin)","First Reformed Church (Meservey)","First Reformed Church (Doon)","Chandler Reformed Church","Greenleafton Reformed Church","Middleburg Free Grace Reformed Church","Salem Reformed Church","Newkirk Reformed Church","Bethany Reformed Church (Clara City)","First Reformed Church (Sheboygan Falls)","Carmel Reformed Church","American Reformed Church (Hull)","First Reformed Church (Ireton)","Hope Reformed Church (George)","First Reformed Church (Inwood)","Zion Reformed Church (Sheffield)","Immanuel Reformed Church","Ramsey Reformed Church","Hope Reformed Church (Parkersburg)","First Reformed Church (Alexander)","First Reformed Church (Willmar)","American Reformed Church (Worthington)","Family of Faith Community Church","Harrison Community Church","Grandview Reformed Church","Christ Community Church (Primghar)","First Reformed Church (Cedar Grove)","Faith Reformed Church (Wisconsin Rapids)","Bethel Reformed Church (Brandon)","Emmanuel Church (Waupun)","First Reformed Church (Waupun)","Alto Reformed Church","Riverview Reformed Church","First Reformed Church (Volga)","Valley Springs Reformed Church","Aurora Reformed Church","Emmanuel Reformed Church (Springfield)","Living Stone Prison Church","Good News Reformed Church","Freedom's Gate Church","First Reformed Church (Sioux Falls)","Arise Church","First Reformed Church (Platte)","Calvary Reformed Church","First Reformed Church (Mitchell)","Second Reformed Church","Delaware Reformed Church","The Reformed Church (Dell Rapids)","Bethel Reformed Church (Davis)","Grace Reformed Church (Corsica)","First Reformed Church (Colton)","Chancellor Reformed Church","Hamlin Reformed Church","Bethany Reformed Church (Canton)","Faith Reformed Church (Brookings)","Zion Reformed Church (Amherst)","Faith Community Church (Wishek)","Red River Church","North Marion Reformed Church","Strasburg Reformed Church","First Reformed Church (Litchville)","Hope Reformed Church (Hague)","Bismarck Community Church","Antelope Valley Reformed Church","Woodstock Community Church","Steen Reformed Church","American Reformed Church (Luverne)","Grant Reformed Church","First Reformed Church (Sanborn)"],"r":[[20260614,4,"Heidelberg Catechism-Question 2","https://www.youtube.com/watch?v=TeEofxwk7Vc","Pastor Steve VanWyhe","",1,0,"TeEofxwk7Vc",[0],"title: “6-14-2026\" Heidelberg Catechism-Question 2 \"Pastor Stev”"],[20260607,4,"Heidelberg Catechism-Question 1","https://www.youtube.com/watch?v=tnXZtE2DlGk","Pastor Steve VanWyhe","",1,0,"tnXZtE2DlGk",[0],"title: “6-7-2026\" Heidelberg Catechism-Question 1 \"Pastor Stev”"],[20260419,23,"Heidelberg Catechism. Are children to be baptized?","https://www.youtube.com/watch?v=-v-cvK17Iho","","",1,0,"-v-cvK17Iho",[0],"title: “Heidelberg Catechism. Are children to be bap”"],[20260329,23,"Heidelberg Catechism Lord’s Day 26-27","https://www.youtube.com/watch?v=FTrz_tKTDLE","","",1,0,"FTrz_tKTDLE",[26,27],"title: “Heidelberg Catechism Lord’s Day 26-27”"],[20260308,23,"Heidelberg Catechism Lord’s Day 25","https://www.youtube.com/watch?v=DoLdieF1-VU","","",1,0,"DoLdieF1-VU",[25],"title: “Heidelberg Catechism Lord’s Day 25”"],[20260301,23,"Heidelberg Catechism Lord’s Day 23-24","https://www.youtube.com/watch?v=0xEv8bbyza4","","",1,0,"0xEv8bbyza4",[23,24],"title: “Heidelberg Catechism Lord’s Day 23-24”"],[20260222,23,"Heidelberg Catechism Lord’s Day 21-22","https://www.youtube.com/watch?v=5UZyP_PW2_A","","",1,0,"5UZyP_PW2_A",[21,22],"title: “Heidelberg Catechism Lord’s Day 21-22”"],[20260201,23,"Heidelberg Catechism Lord’s Day 19-21","https://www.youtube.com/watch?v=5Wg5MB1dxPU","","",1,0,"5Wg5MB1dxPU",[19,20,21],"title: “Heidelberg Catechism Lord’s Day 19-21”"],[20260125,23,"Heidelberg Catechism Lord’s 17-18","https://www.youtube.com/watch?v=mPuKWN92nvc","","",1,0,"mPuKWN92nvc",[0],"title: “Heidelberg Catechism Lord’s 17-18”"],[20251130,57,"30Nov2025service","https://www.youtube.com/watch?v=Ic_0elA7pko","Elder Board","",1,0,"Ic_0elA7pko",[100033],"description: “God hunt.\" The Praise Team led us in 3 songs. The Belgic Confession article 33 shares with us the…”"],[20251123,23,"Heidelberg Catechism Lord’s Day 15-16","https://www.youtube.com/watch?v=gG2xDB5T-_k","","",1,0,"gG2xDB5T-_k",[15,16],"title: “Heidelberg Catechism Lord’s Day 15-16”"],[20251109,23,"Heidelberg Catechism Lord’s Day 13-14","https://www.youtube.com/watch?v=JaI6tuCdbOQ","","",1,0,"JaI6tuCdbOQ",[13,14],"title: “Heidelberg Catechism Lord’s Day 13-14”"],[20251102,23,"Heidelberg Catechism Lord’s Day 11-12","https://www.youtube.com/watch?v=4UGtLBrJsts","","",1,0,"4UGtLBrJsts",[11,12],"title: “Heidelberg Catechism Lord’s Day 11-12”"],[20251026,23,"Heidelberg Catechism: Lord’s Day 9-10","https://www.youtube.com/watch?v=zKtvV9FTBL0","","",1,0,"zKtvV9FTBL0",[9,10],"title: “Heidelberg Catechism: Lord’s Day 9-10”"],[20251019,23,"Heidelberg Catechism Lord’s Day 7-8","https://www.youtube.com/watch?v=uaRoNRwjp7g","","",1,0,"uaRoNRwjp7g",[7,8],"title: “Heidelberg Catechism Lord’s Day 7-8”"],[20251012,23,"Heidelberg Catechism Lord’s Day 5","https://www.youtube.com/watch?v=yKzVwi5dvV0","","",1,0,"yKzVwi5dvV0",[5],"title: “Heidelberg Catechism Lord’s Day 5”"],[20251005,23,"Heidelberg Catechism Lord’s Day 4","https://www.youtube.com/watch?v=YtL-ZI3S0so","","",1,0,"YtL-ZI3S0so",[4],"title: “Heidelberg Catechism Lord’s Day 4”"],[20250928,23,"Heidelberg Catechism Lord’s Day 3","https://www.youtube.com/watch?v=ut8MiUiCcCY","","",1,0,"ut8MiUiCcCY",[3],"title: “Heidelberg Catechism Lord’s Day 3”"],[20250923,23,"Heidelberg Catechism, Lord’s day 2￼","https://www.youtube.com/watch?v=6uhlfPUA0qk","","",1,0,"6uhlfPUA0qk",[2],"title: “Heidelberg Catechism, Lord’s day 2￼”"],[20250914,23,"Heidelberg catechism Lord’s Day 1.","https://www.youtube.com/watch?v=l9-rnpfXTyY","","",1,0,"l9-rnpfXTyY",[1],"title: “Heidelberg catechism Lord’s Day 1.”"],[20250602,23,"Sunday School Belgic Week 21","https://www.youtube.com/watch?v=xXNBoT_F7H8","","",1,0,"xXNBoT_F7H8",[100000],"title: “Sunday School Belgic Week 21”"],[20250518,23,"Sunday School Belgic Week 20","https://www.youtube.com/watch?v=mL9e__5mTjs","","",1,0,"mL9e__5mTjs",[100000],"title: “Sunday School Belgic Week 20”"],[20250511,23,"Sunday School Belgic week 19","https://www.youtube.com/watch?v=QfF-T4WF2ok","","",1,0,"QfF-T4WF2ok",[100000],"title: “Sunday School Belgic week 19”"],[20250504,23,"Belgic week 18","https://www.youtube.com/watch?v=ujqGd_heP00","","",1,0,"ujqGd_heP00",[100000],"title: “Belgic week 18”"],[20250427,23,"Belgic week 17","https://www.youtube.com/watch?v=J1EOTClddwA","","",1,0,"J1EOTClddwA",[100000],"title: “Belgic week 17”"],[20250413,23,"Belgic confession Week 16","https://www.youtube.com/watch?v=kODRqWpAocQ","","",1,0,"kODRqWpAocQ",[100000],"title: “Belgic confession Week 16”"],[20250330,23,"Belgic Confession Week 15","https://www.youtube.com/watch?v=keqjSIylnJo","","",1,0,"keqjSIylnJo",[100000],"title: “Belgic Confession Week 15”"],[20250323,23,"Belgic confession week 14","https://www.youtube.com/watch?v=fHUtCSqR2Ho","","",1,0,"fHUtCSqR2Ho",[100000],"title: “Belgic confession week 14”"],[20250316,23,"Belgic confession week 13","https://www.youtube.com/watch?v=7y-AQjoZzbE","","",1,0,"7y-AQjoZzbE",[100000],"title: “Belgic confession week 13”"],[20250309,23,"Belgic confession week 12","https://www.youtube.com/watch?v=H8oAaMk1w8E","","",1,0,"H8oAaMk1w8E",[100000],"title: “Belgic confession week 12”"],[20250302,23,"Sunday School Belgic week 11","https://www.youtube.com/watch?v=Jvt36F9bPhc","","",1,0,"Jvt36F9bPhc",[100000],"title: “Sunday School Belgic week 11”"],[20250216,23,"Belgic Confession week 10","https://www.youtube.com/watch?v=z39izPYWLT0","","",1,0,"z39izPYWLT0",[100000],"title: “Belgic Confession week 10”"],[20250126,23,"Sunday School. Belgic week 9.","https://www.youtube.com/watch?v=du8HOAtH2bo","","",1,0,"du8HOAtH2bo",[100000],"title: “Sunday School. Belgic week 9.”"],[20241215,23,"Sunday School Belgic week 8","https://www.youtube.com/watch?v=vfX10JlBPRg","","",1,0,"vfX10JlBPRg",[100000],"title: “Sunday School Belgic week 8”"],[20241208,23,"Sunday school Belgic week 7","https://www.youtube.com/watch?v=9EKjq-AeMfs","","",1,0,"9EKjq-AeMfs",[100000],"title: “Sunday school Belgic week 7”"],[20241110,23,"Sunday School. Belgic confession week 5.","https://www.youtube.com/watch?v=ruPfKTUG3ME","","",1,0,"ruPfKTUG3ME",[100000],"title: “Sunday School. Belgic confession week 5.”"],[20241103,23,"Sunday school Belgic week 6","https://www.youtube.com/watch?v=OvTW2qnGxm8","","",1,0,"OvTW2qnGxm8",[100000],"title: “Sunday school Belgic week 6”"],[20241103,23,"Sunday school: Belgic Week 4","https://www.youtube.com/watch?v=sxmN7cewRpE","","",1,0,"sxmN7cewRpE",[100000],"title: “Sunday school: Belgic Week 4”"],[20241027,23,"Sunday school: Belgic confession week 3","https://www.youtube.com/watch?v=86TJE_QDAK0","","",1,0,"86TJE_QDAK0",[100000],"title: “Sunday school: Belgic confession week 3”"],[20241013,23,"Sunday school. Belgic confession week 2","https://www.youtube.com/watch?v=aYAYMLrSlDI","","",1,0,"aYAYMLrSlDI",[100000],"title: “Sunday school. Belgic confession week 2”"],[20241006,23,"Sunday School Belgic Confession, article 1","https://www.youtube.com/watch?v=v4XP_wJVaas","","",1,0,"v4XP_wJVaas",[100001],"title: “Sunday School Belgic Confession, article 1”"],[20240310,12,"The Temptation","https://www.youtube.com/watch?v=AqgQytzIKN4","","Genesis 3:1-7",1,0,"AqgQytzIKN4",[0],"description: “ion\" Genesis 3:1-7 Matthew 4:1-11 Heidelberg Catechism Q & A 6-8”"],[20240225,12,"The Garden of Eden","https://www.youtube.com/watch?v=W1HqN2TmL9M","","Genesis 2:4-17",1,0,"W1HqN2TmL9M",[0],"description: “he Garden of Eden\" Genesis 2:4-17 Heidelberg Q & A #31”"],[20231126,3,"Gratitude--Heidelberg Catechism: Lord's Day 32-33","https://www.youtube.com/watch?v=BDs8yPl6iQw","","",1,0,"BDs8yPl6iQw",[32,33],"title: “\"Gratitude--Heidelberg Catechism: Lord's Day 32-33\" November 26, 2023 @ 9:00am”"],[20231119,34,"Bethel Church Worship Service - November 19, 2023","https://www.youtube.com/watch?v=qiNZzFNK3-4","John Tilstra","",1,0,"qiNZzFNK3-4",[0],"description: “d Thanksgiving Galatians 5:16-26; Heidelberg Catechism, Q & A 86-87 The Goal o”"],[20231119,3,"Deliverance--Heidelberg Catechism: Lord's Day 5-6","https://www.youtube.com/watch?v=_ZzbPfDX4po","","",1,0,"_ZzbPfDX4po",[5,6],"title: “eliverance--Heidelberg Catechism: Lord's Day 5-6\" November 19, 2023 @ 9:00am”"],[20231112,3,"Misery--Heidelberg Catechism: Lord's Day 2-4","https://www.youtube.com/watch?v=qwdWiq904WE","","",1,0,"qwdWiq904WE",[2,3,4],"title: “\"Misery--Heidelberg Catechism: Lord's Day 2-4\" November 12, 2023 @ 9:00am”"],[20231105,3,"Christian Comfort--Heidelberg Catechism: Lord's Day 1","https://www.youtube.com/watch?v=CbDLTYMCoVc","","",1,0,"CbDLTYMCoVc",[1],"title: “an Comfort--Heidelberg Catechism: Lord's Day 1\" November 5, 2023 @ 9:00am”"],[20190422,55,"A Gift from the Tomb","https://www.youtube.com/watch?v=TnneTqAHFPM","Pastor Dan De Graff","1 Corinthians 15:1-26, 54-58",1,0,"TnneTqAHFPM",[200000],"description: “rinthians 15:1-26, 54-58 Summary: Canons of Dort Main Points 3-4: Articles 14-17;”"],[20190419,55,"A Tragic and Good Friday","https://www.youtube.com/watch?v=gIUIX1Jx8Go","Pastor Dan De Graff","Luke 23:26-49",1,0,"gIUIX1Jx8Go",[200000],"description: “Scripture: Luke 23:26-49 Summary: Canons of Dort Main Points 3-4, Articles 7-13 Se”"],[20190414,55,"4-14-19 AM Sermon-Pastor Dan De Graff","https://www.youtube.com/watch?v=UtOB_wh5DD8","Pastor Dan De Graff","Jeremiah 17:5-13",1,0,"UtOB_wh5DD8",[200000],"description: “ipture: Jeremiah 17:5-13 Summary: Canons of Dort Main Points 3-4, Articles 1-6; Re”"],[20190402,55,"3-31-19 AM Sermon-Pastor Dan De Graff","https://www.youtube.com/watch?v=SNFRlGANS64","Pastor Dan De Graff","Romans 9:14-29",1,0,"SNFRlGANS64",[200000],"description: “cripture: Romans 9:14-29 Summary: Canons of Dort Main Point 2, Articles 1-9; Rejec”"],[20190326,55,"What Did Jesus Do?","https://www.youtube.com/watch?v=lUFzc3FNhO0","Pastor Dan De Graff","2 Timothy 1:3-14",1,0,"lUFzc3FNhO0",[200000],"description: “ipture: 2 Timothy 1:3-14 Summary: Canons of Dort Main Point 1, Rejections 1-9 Serm”"],[20190319,55,"Who Knows Your Future?","https://www.youtube.com/watch?v=hyq70PiHYkM","Pastor Dan De Graff","Ephesians 2:1-10",1,0,"hyq70PiHYkM",[200000],"description: “ipture: Ephesians 2:1-10 Summary: Canons of Dort Main Point 1, Articles 11-18 Serm”"],[20190313,55,"Chosen Before the Creation","https://www.youtube.com/watch?v=OQ6HUQOm4aY","Pastor Dan De Graff","Ephesians 1:3-14",1,0,"OQ6HUQOm4aY",[200000],"description: “ipture: Ephesians 1:3-14 Summary: Canons of Dort Main Point 1, Articles 1-10 Sermo”"]],"s":[["HC","Heidelberg Catechism"],["BC","Belgic Confession"],["CD","Canons of Dort"]],"ha":[18,9,17,15],"sm":{},"cu":{"0":"churches/first-reformed-church-sheldon.html","1":"churches/first-reformed-church-rock-valley.html","2":"churches/the-broken-church.html","3":"churches/first-reformed-church-sibley.html","4":"churches/first-reformed-church-rock-rapids.html","5":"churches/archer-reformed-church.html","6":"churches/first-reformed-church-baldwin.html","7":"churches/first-reformed-church-meservey.html","8":"churches/first-reformed-church-doon.html","9":"churches/chandler-reformed-church.html","10":"churches/greenleafton-reformed-church.html","11":"churches/middleburg-free-grace-reformed-church.html","12":"churches/salem-reformed-church.html","13":"churches/newkirk-reformed-church.html","14":"churches/bethany-reformed-church-clara-city.html","15":"churches/first-reformed-church-sheboygan-falls.html","16":"churches/carmel-reformed-church.html","17":"churches/american-reformed-church-hull.html","18":"churches/first-reformed-church-ireton.html","19":"churches/hope-reformed-church-george.html","20":"churches/first-reformed-church-inwood.html","21":"churches/zion-reformed-church-sheffield.html","22":"churches/immanuel-reformed-church.html","23":"churches/ramsey-reformed-church.html","24":"churches/hope-reformed-church-parkersburg.html","25":"churches/first-reformed-church-alexander.html","26":"churches/first-reformed-church-willmar.html","27":"churches/american-reformed-church-worthington.html","28":"churches/family-of-faith-community-church.html","29":"churches/harrison-community-church.html","30":"churches/grandview-reformed-church.html","31":"churches/christ-community-church-primghar.html","32":"churches/first-reformed-church-cedar-grove.html","33":"churches/faith-reformed-church-wisconsin-rapids.html","34":"churches/bethel-reformed-church-brandon.html","35":"churches/emmanuel-church-waupun.html","36":"churches/first-reformed-church-waupun.html","37":"churches/alto-reformed-church.html","38":"churches/riverview-reformed-church.html","39":"churches/first-reformed-church-volga.html","40":"churches/valley-springs-reformed-church.html","41":"churches/aurora-reformed-church.html","42":"churches/emmanuel-reformed-church-springfield.html","43":"churches/living-stone-prison-church.html","44":"churches/good-news-reformed-church.html","45":"churches/freedom-s-gate-church.html","46":"churches/first-reformed-church-sioux-falls.html","47":"churches/arise-church.html","48":"churches/first-reformed-church-platte.html","49":"churches/calvary-reformed-church.html","50":"churches/first-reformed-church-mitchell.html","51":"churches/second-reformed-church.html","52":"churches/delaware-reformed-church.html","53":"churches/the-reformed-church-dell-rapids.html","54":"churches/bethel-reformed-church-davis.html","55":"churches/grace-reformed-church-corsica.html","56":"churches/first-reformed-church-colton.html","57":"churches/chancellor-reformed-church.html","58":"churches/hamlin-reformed-church.html","59":"churches/bethany-reformed-church-canton.html","60":"churches/faith-reformed-church-brookings.html","61":"churches/zion-reformed-church-amherst.html","62":"churches/faith-community-church-wishek.html","63":"churches/red-river-church.html","64":"churches/north-marion-reformed-church.html","65":"churches/strasburg-reformed-church.html","66":"churches/first-reformed-church-litchville.html","67":"churches/hope-reformed-church-hague.html","68":"churches/bismarck-community-church.html","69":"churches/antelope-valley-reformed-church.html","70":"churches/woodstock-community-church.html","71":"churches/steen-reformed-church.html","72":"churches/american-reformed-church-luverne.html","73":"churches/grant-reformed-church.html","74":"churches/first-reformed-church-sanborn.html"},"tx":[],"cf":{"TeEofxwk7Vc":[0],"tnXZtE2DlGk":[0],"-v-cvK17Iho":[0],"FTrz_tKTDLE":[26,27],"DoLdieF1-VU":[25],"0xEv8bbyza4":[23,24],"5UZyP_PW2_A":[21,22],"5Wg5MB1dxPU":[19,20,21],"mPuKWN92nvc":[0],"Ic_0elA7pko":[100033],"gG2xDB5T-_k":[15,16],"JaI6tuCdbOQ":[13,14],"4UGtLBrJsts":[11,12],"zKtvV9FTBL0":[9,10],"uaRoNRwjp7g":[7,8],"yKzVwi5dvV0":[5],"YtL-ZI3S0so":[4],"ut8MiUiCcCY":[3],"6uhlfPUA0qk":[2],"l9-rnpfXTyY":[1],"xXNBoT_F7H8":[100000],"mL9e__5mTjs":[100000],"QfF-T4WF2ok":[100000],"ujqGd_heP00":[100000],"J1EOTClddwA":[100000],"kODRqWpAocQ":[100000],"keqjSIylnJo":[100000],"fHUtCSqR2Ho":[100000],"7y-AQjoZzbE":[100000],"H8oAaMk1w8E":[100000],"Jvt36F9bPhc":[100000],"z39izPYWLT0":[100000],"du8HOAtH2bo":[100000],"vfX10JlBPRg":[100000],"9EKjq-AeMfs":[100000],"ruPfKTUG3ME":[100000],"OvTW2qnGxm8":[100000],"sxmN7cewRpE":[100000],"86TJE_QDAK0":[100000],"aYAYMLrSlDI":[100000],"v4XP_wJVaas":[100001],"AqgQytzIKN4":[0],"W1HqN2TmL9M":[0],"BDs8yPl6iQw":[32,33],"qiNZzFNK3-4":[0],"_ZzbPfDX4po":[5,6],"qwdWiq904WE":[2,3,4],"CbDLTYMCoVc":[1],"TnneTqAHFPM":[200000],"gIUIX1Jx8Go":[200000],"UtOB_wh5DD8":[200000],"SNFRlGANS64":[200000],"lUFzc3FNhO0":[200000],"hyq70PiHYkM":[200000],"OQ6HUQOm4aY":[200000]},"hl":["First Head","Second Head","Third/Fourth Head","Fifth Head"]};var CH=D.c,ROWS=D.r,S=D.s,CU=D.cu,HA=D.ha,HL=D.hl,SM=D.sm,CF=D.cf,TXO=txo(D.tx);
+var SPON=1,CFP='confessions.html';
+var CFS=['Heidelberg Catechism','Belgic Confession','Canons of Dort','Belhar Confession','Great Lakes Catechism'],HEADL=['','First Head','Second Head','Third/Fourth Head','Fifth Head'];
+function cfl(c){var s=Math.floor(c/100000),n=c%100000,t=CFS[s];if(!n)return t;if(s===0)return t+' \u00b7 Lord\u2019s Day '+n;if(s===1)return t+' \u00b7 Article '+n;if(s===2){var h=Math.floor(n/100),a=n%100;return t+' \u00b7 '+HEADL[h]+(a?', Article '+a:'');}return t;}
+function $(i){return document.getElementById(i);}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function dnice(n,ap){var s=String(n);if(s.length!==8)return '';var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return(ap?'\u2248 ':'')+M[+s.slice(4,6)-1]+' '+(+s.slice(6))+', '+s.slice(0,4);}
+function mk(r,o){
+  o=o||{};var base=o.base||'',card=el('div','rc'),top=el('div','rtop');
+  top.appendChild(el('span','rd',dnice(r[0],r[7])));
+  if(o.church){var c=el('span','rch');if(o.churchUrl&&o.churchUrl[r[1]]){var a=el('a',null,CH[r[1]]);a.href=o.churchUrl[r[1]];c.appendChild(a);}else c.textContent=CH[r[1]];top.appendChild(c);}
+  card.appendChild(top);
+  var t=el('div','rt');
+  var spu=SPON&&r[8]?base+'s/'+r[8]+'.html':'';if(spu){var a2=el('a',null,r[2]||'(untitled)');a2.href=spu;t.appendChild(a2);}else if(r[3]){var a2=el('a',null,r[2]||'(untitled)');a2.href=r[3];a2.target='_blank';a2.rel='noopener';t.appendChild(a2);}else t.textContent=r[2]||'(untitled)';
+  if(!r[6])t.appendChild(el('span','tag','other upload'));
+  if(r[8]&&SPON&&r[3]){var dl=el('a','det',/(?:youtube\.com|youtu\.be)\//.test(r[3])?'YouTube':'Source');dl.href=r[3];dl.target='_blank';dl.rel='noopener';t.appendChild(dl);}
+  card.appendChild(t);
+  if(o.pastor!==false&&r[4])card.appendChild(el('div','rm','Pastor: '+r[4]));
+  if(r[5]){var d=el('div','rm','Scripture: ');d.appendChild(el('span','scr',r[5]));card.appendChild(d);}
+  if(o.sm&&r[8]&&o.sm[r[8]]){var sd=el('div','rm','Series: '),sa=el('a',null,o.sm[r[8]][0]);sa.href=base+'series.html#'+o.sm[r[8]][1];sd.appendChild(sa);card.appendChild(sd);}
+  if(o.cf&&r[8]&&o.cf[r[8]]){var cd=el('div','rm cfl','Standards: ');o.cf[r[8]].forEach(function(c){var s=Math.floor(c/100000),n=c%100000,ca=el('a','cref',cfl(c));ca.setAttribute('data-c',c);ca.href=CFP?base+CFP+'#'+['hc','bc','cd','bel','glc'][s]+(n&&s<3?'/'+n:''):'#';cd.appendChild(ca);});card.appendChild(cd);}
+  if(o.tx){var vm=/[?&]v=([A-Za-z0-9_-]{11})/.exec(r[3]||'');if(vm&&o.tx[vm[1]]){var td=document.createElement('details');td.className='tx';td.setAttribute('data-v',vm[1]);var ts=document.createElement('summary');ts.textContent='View transcript';td.appendChild(ts);td.appendChild(el('div','txbody',''));card.appendChild(td);}}
+  return card;
+}
+function txo(a){var o={};(a||[]).forEach(function(v){o[v]=1;});return o;}
+
+var chs=$('chsel'),incl=$('incl'),tabs=$('tabs'),gridBox=$('grid'),res=$('results'),st={s:0,n:-1},shown=40;
+for(var i=0;i<CH.length;i++){var o=el('option',null,CH[i]);o.value=i;chs.appendChild(o);}
+function ok(r){return(incl.checked||r[6])&&(chs.value===''||r[1]===+chs.value);}
+var KEY=['hc','bc','cd','bel'];
+function code(k){return S[k][0].toLowerCase();}
+function tally(){
+  var t=S.map(function(){return{all:0,n:{}};});
+  for(var i=0;i<ROWS.length;i++){var r=ROWS[i];if(!ok(r))continue;var seen={};
+    r[9].forEach(function(h){var s=Math.floor(h/100000),n=h%100000;t[s].n[n]=(t[s].n[n]||0)+1;if(!seen[s]){seen[s]=1;t[s].all++;}});}
+  return t;
+}
+function btn(label,n,on,fn,cls){var b=el('button','pb'+(cls?' '+cls:''));b.type='button';b.appendChild(el('span','pl',label));b.appendChild(el('span','pn',n==null?'':String(n)));if(n===0)b.disabled=true;if(on)b.className+=' on';b.addEventListener('click',fn);return b;}
+function hashOf(){var h='#'+code(st.s);if(st.n===0)h+='/u';else if(st.n>0)h+='/'+st.n;return h;}
+function go(s,n,noscroll){st.s=s;st.n=n;shown=40;history.replaceState(null,'',hashOf());draw();if(!noscroll&&n!==-1)res.scrollIntoView({behavior:'smooth',block:'start'});}
+function drawTabs(t){
+  tabs.textContent='';
+  S.forEach(function(s,k){tabs.appendChild(btn(s[1],t[k].all,st.s===k,function(){go(k,-1,true);},''));});
+}
+function drawGrid(t){
+  gridBox.textContent='';var k=st.s,c=S[k][0],cnt=t[k].n;
+  gridBox.appendChild(el('h2',null,S[k][1]+': pick '+(c==='HC'?'a Lord\u2019s Day':c==='BC'?'an article':c==='CD'?'a head or article':'a section')));
+  var g=el('div','grid hd');
+  g.appendChild(btn('All',t[k].all,st.n===-1,function(){go(k,-1,true);},'wide'));
+  g.appendChild(btn('Unnumbered',cnt[0]||0,st.n===0,function(){go(k,0);},'wide'));
+  if(c==='HC'||c==='BC'){var mx=c==='HC'?52:37;for(var n=1;n<=mx;n++)(function(n){g.appendChild(btn(String(n),cnt[n]||0,st.n===n,function(){go(k,n);}));})(n);gridBox.appendChild(g);}
+  else if(c==='CD'){gridBox.appendChild(g);for(var h=1;h<=4;h++){(function(h){gridBox.appendChild(el('div','sub',HL[h-1]));var gg=el('div','grid hd');gg.appendChild(btn('Head',cnt[h*100]||0,st.n===h*100,function(){go(k,h*100);}));for(var a=1;a<=HA[h-1];a++)(function(a){gg.appendChild(btn(String(a),cnt[h*100+a]||0,st.n===h*100+a,function(){go(k,h*100+a);}));})(a);gridBox.appendChild(gg);})(h);}}
+  else gridBox.appendChild(g);
+}
+function label(){var c=S[st.s][0];if(st.n===-1)return S[st.s][1]+' \u2014 all sermons';if(st.n===0)return S[st.s][1]+' \u2014 named without a number';
+  if(c==='HC')return 'Lord\u2019s Day '+st.n;if(c==='BC')return 'Belgic Confession, Article '+st.n;
+  if(c==='CD'){var h=Math.floor(st.n/100),a=st.n%100;return 'Canons of Dort, '+HL[h-1]+(a?', Article '+a:' (head)');}return S[st.s][1];}
+function drawResults(){
+  res.textContent='';var list=[];
+  for(var i=0;i<ROWS.length;i++){var r=ROWS[i];if(!ok(r))continue;
+    for(var j=0;j<r[9].length;j++){var s=Math.floor(r[9][j]/100000),n=r[9][j]%100000;if(s===st.s&&(st.n===-1||n===st.n)){list.push(r);break;}}}
+  res.appendChild(el('h2',null,label()+' \u2014 '+list.length+' sermon'+(list.length===1?'':'s')));
+  var n=Math.min(list.length,shown);
+  for(var i2=0;i2<n;i2++){var c=mk(list[i2],{church:true,churchUrl:CU,sm:SM,tx:TXO,cf:CF});c.appendChild(el('div','ev cx',list[i2][10]));res.appendChild(c);}
+  if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=40;drawResults();});res.appendChild(m);}
+  if(!list.length)res.appendChild(el('p','hint','No sermons match these filters.'));
+}
+function draw(){var t=tally();drawTabs(t);drawGrid(t);drawResults();}
+function fromHash(){
+  var p=(location.hash||'').replace(/^#/,'').split('/');st.s=0;st.n=-1;
+  for(var k=0;k<S.length;k++)if(code(k)===p[0])st.s=k;
+  if(p[1]==='u')st.n=0;else if(/^\d+$/.test(p[1]||''))st.n=+p[1];
+  shown=40;draw();
+}
+incl.addEventListener('change',function(){shown=40;draw();});chs.addEventListener('change',function(){shown=40;draw();});
+window.addEventListener('hashchange',fromHash);fromHash();
+var SG={};
+window.PSV=function(){var o=[];for(var i=0;i<ROWS.length;i++)if(ok(ROWS[i]))o.push(ROWS[i]);return{label:'sermons that name a Reformed standard',items:PSROWS(o,{base:'',tx:null})};};
+if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
+</script>
+<script src="scripture-links.js?v=3cb7cfd6" defer></script><script src="confession-links.js?v=5d7cf356" data-conf="confessions.html" defer></script>
+<script src="page-search.js?v=40c18792" data-meta="1" defer></script>
+<script>(function(){var H='#toggle-goatcounter';function show(m,ok){var d=document.createElement('div');d.setAttribute('role','status');d.style.cssText='position:fixed;top:0;left:0;right:0;z-index:2147483647;box-sizing:border-box;padding:18px 60px 18px 16px;color:#fff;background:'+(ok?'#14532d':'#7f1d1d')+';font:600 20px/1.35 -apple-system,system-ui,Helvetica,Arial,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.35)';var t=document.createElement('span');t.textContent=m;d.appendChild(t);var p=location.pathname.split('/')[1];if(p){var a=document.createElement('a');a.href='/'+p+'/counting.html';a.textContent=' Check status';a.style.cssText='color:#fff;text-decoration:underline;font-weight:600;white-space:nowrap';d.appendChild(a);}var b=document.createElement('button');b.type='button';b.textContent='×';b.setAttribute('aria-label','Close');b.style.cssText='position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:22px;background:rgba(255,255,255,.25);color:#fff;font:700 28px/1 -apple-system,system-ui,sans-serif;cursor:pointer';b.onclick=function(){d.parentNode&&d.parentNode.removeChild(d)};d.appendChild(b);(document.body||document.documentElement).appendChild(d);}function run(){if(location.hash!==H)return;var r;try{if(localStorage.getItem('skipgc')==='t'){localStorage.removeItem('skipgc');r=1}else{localStorage.setItem('skipgc','t');r=0}}catch(e){r=-1}show(r===0?'Your visits are NOT counted on this browser (both sermon sites).':r===1?'Your visits ARE counted again on this browser.':'This browser would not let the site save the setting (private browsing?). Use the status page instead.',r===0);try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}run();window.addEventListener('hashchange',run);})();</script><script data-goatcounter="https://harvestsermons.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+<!--plinks--><script src="preacher-links.js" defer></script>
+</body>
+</html>
