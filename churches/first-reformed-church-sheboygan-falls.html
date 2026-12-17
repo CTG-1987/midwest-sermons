@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"McAN6Qk3Nl8":["Turn Your Eyes Upon Jesus","My Jesus, I Love Thee","Great Is Thy Faithfulness","The Old Rugged Cross","Amazing Grace","In Times Like These","What a Friend We Have in Jesus","In The Garden","Fill My Cup, Lord","It Is Well With My Soul","Faith is the Victory","Onward Christian Soldiers","Until Then","Count Your Blessings","All Creatures of Our God and King","How Great Thou Art","Mansions Over the Hill Top","I Know Who Holds Tomorrow","Living for Jesus","In Christ Alone","Wonderful Grace of Jesus"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 

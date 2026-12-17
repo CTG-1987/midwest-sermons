@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"NXK3tCn48tY":["Joy To the World","Hark the Herald Angels Sing","One Small Child","Come On Ring Those Bells","Oh What a Special Night","O Come All Ye Faithful","Emmanuel"],"Oick8cgwbTo":["O Come O Come Emmanuel","O Come, All Ye Faithful","Infant Holy, Infant Lowly","A Thousand Candles","Joy To the World","Emmanuel"],"x4Lv5MxYTgA":["Silent Night","O Come O Come Emmanuel","What Child is This?","The First Noel","Emmanuel"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 

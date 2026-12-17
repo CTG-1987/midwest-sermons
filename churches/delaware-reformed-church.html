@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"dkK9jzdVQjo":["O Come Let Us Adore Him","While Shepherds Watched Their Flocks","Infant Holy, Infant Lowly","Fairest Lord Jesus","Angels We Have Heard on High","If Christ Had Not Come","Come Thou Long Expected Jesus"],"ihv1Nwy8hdA":["Come On, Ring Those Bells","Light of the Stable","Away in a Manger","Where Can I Find Peace","What a Glorious Night"],"41YykYYHiAs":["Angels, from the Realms of Glory","O Come, O Come, Emanuel","Praise to the Lord, the Almighty","How Great Our Joy","The Perfect Gift","As with Gladness, Men of Old"],"onPy77DUn0s":["I Just Came to Praise the Lord","In Thanksgiving Let Us Praise Him","Now Thank We All our God","Give Thanks","All We Like Sheep!!","He Lifted Me"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 </script>

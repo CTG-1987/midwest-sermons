@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"Abk6ajRxeWw":["Joyful, Joyful We Adore You","Praise God from Whom All Blessings Flow","Joy to the World"],"k_2WuDyMH24":["Go, Tell It on the Mountain","Praise God from Whom All Blessings Flow","It Came Upon the Midnight Clear"],"hsmZDWPHjok":["Come, Thou Long-Expected Jesus","Praise God from Whom All Blessings Flow","O Come, O Come, Emmanuel","Shout To The Lord"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 

@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"LPNuFXBBqwE":["Angels We Have Heard On High","Oh Little Town Of Bethlehem","Joy To The World","Oh Holy Night"],"QqkIAj-5f1k":["Hark The Herald Angels Sing","Born On That Day","Oh Come Oh Come Emmanuel","Come Thou Long Expected Jesus"],"YqTL2DUFNS0":["Infant Holy Infant Lowly","How Great Our Joy","Worthy Of It All","Oh Thou Joyful O Thou Wonderful","Go Tell It On The Mountain"],"nIJ2pLcgFkQ":["Hungry","Worthy Of It All","Ancient Words","In Christ Alone"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 

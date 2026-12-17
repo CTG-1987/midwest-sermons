@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"T4xSy45D0Oc":["If That Isn't Love","All My Songs","I Surrender All","Jesus Paid It All","He Touched Me","Blessed Jesus Hold My Hand","When God Dips His Love In My Heart","At the Crossing","Jesus Hold My Hand","Till the Storm Passes By"],"UgTSFafyvq4":["Bring My Children Home","In That City","What A Day That Will Be","While Ages Roll","Jesus Took My Burdens","Deeper Deeper","At the Crossing","Just a Little Talk With Jesus","Sing Praise","O Holy Night"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 

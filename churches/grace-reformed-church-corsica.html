@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"j3giuTWd6H4":["Jerusalem"],"FdwK6BW0bhU":["America the Beautiful","Ancient Words","Behold Our God","God of Our Fathers","Fight the Good Fight","God Bless Our Native Land","My Country, 'Tis of Thee"],"sTYrz_eD-GM":["Jesus Saves!","The Lord Is My Salvation","Freely, Freely","Nothing But the Blood","Tell Me the Old, Old Story","There Is Power in the Blood"],"ein4lF_E7x0":["Joyful, Joyful, We Adore Thee","Oh How Good It Is","The Family of God","Happy the Home When God Is There","Faith of Our Mothers","A Christian Home"],"qIJahmWPmYs":["10,000 Reasons (Bless the Lord)","Build My Life","Love Lifted Me","Just a Closer Walk with Thee","O Master, Let Me Walk with Thee","Trust and Obey"],"iLRwosPAeAo":["All Hail the Power of Jesus' Name","My Jesus, I Love Thee","How Shall the Young Direct Their Way","Christian, Do You Struggle","Give Me Jesus","God Be with You Till We Meet Again"],"svRa1eMip-Q":["In Christ Alone","Waymaker","O Love of God, How Strong and True","Lead Me, Guide Me","How Vast the Benefits Divine","How Firm a Foundation","I Know Not Why God's Wondrous Grace"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 
