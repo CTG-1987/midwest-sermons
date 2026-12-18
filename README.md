@@ -2,7 +2,7 @@
 
 Sermon **metadata** archive for the Midwest Network of the Alliance of Reformed Churches (ARC): 75 churches in Iowa, Minnesota, Wisconsin, South Dakota, North Dakota and Michigan.
 
-- Live site: https://ctg-1987.github.io/midwest-sermons/
+- Live site: https://reformedsermonarchive.org/midwest-sermons/
 - Repo: https://github.com/CTG-1987/midwest-sermons (GitHub Pages, branch `main`, root)
 
 What is listed: title, date, preacher, scripture, link, short description, song titles and church, only as each church publishes them

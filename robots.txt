@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ctg-1987.github.io/midwest-sermons/sitemap.xml
+Sitemap: https://reformedsermonarchive.org/midwest-sermons/sitemap.xml
