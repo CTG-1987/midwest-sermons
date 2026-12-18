@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"TL1Z-ZzASsE":["O Come, All Ye Faithful","Angels from the Realms of Glory"],"GtHFXk6YSQg":["Revelation Song"],"W1HqN2TmL9M":["Guide Me, O Thou Great Jehovah"],"Ys8TZb0P5UE":["Great Are You Lord"],"-XqrrTZ4Gu0":["Great Is Thy Faithfulness"],"kLn8nqKDWR8":["For the Beauty of the Earth"],"Nn91ReBBT_I":["Blessed Be Your Name"],"26Wa-ugn9dQ":["Standing on the Promises"],"Fk3Zs5cFL6U":["I Surrender All"],"verdMTaZl-g":["Love Divine, All Loves Excelling"],"cdCrwIunYlE":["The Church's One Foundation"],"JNMsxq9hZGQ":["Great Are You Lord"],"KnUsBWwW_to":["Days of Elijah"],"r36STdqHfTg":["Be Thou My Vision"],"qsJQ54KxB0s":["Open the Eyes of My Heart"],"7rGWeI33q0E":["All Hail the Power of Jesus' Name"],"twuIOPNS4-s":["All Hail the Power of Jesus' Name"],"h3CIYKehL7s":["Be Thou My Vision"],"EpHJaD87NQU":["O Come, All Ye Faithful"],"2P8X4Gf1X6o":["Lord, I Lift Your Name on High"],"Bcdr9Oyj88A":["Open the Eyes of My Heart"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 

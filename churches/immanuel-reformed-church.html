@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"7l4qE-6aBbU":["How Great Thou Art"],"pXfdvSxT6Jg":["Joyful, Joyful, We Adore Thee"],"2yd-H4aV19g":["Holy, Holy, Holy"],"k3BaVOqkiMg":["I Love to Tell the Story","Great Is Thy Faithfulness"],"cCYtJx-qIpc":["It Is Well with My Soul"],"K-L-FQO1jGA":["Be Thou My Vision"],"fjhxN8dYtT4":["Better Is One Day"],"JJUQs-MR3Wg":["In Christ Alone"],"ZeXW4dggZYU":["It Is Well with My Soul"],"lno_qRjZhns":["Great Is Thy Faithfulness"],"nCUfX_6RvuY":["Go Tell It on the Mountain"],"PHhK_lQyFTI":["Infant Holy, Infant Lowly","Angels We Have Heard on High"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 

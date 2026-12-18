@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"VXGdflw6wOo":["Tremble"],"Dgg_BNnxwCs":["Come, Ye Sinners, Poor and Needy"],"z_yrPF7FLfM":["I Will Sing of My Redeemer"],"an7bDQQCHXY":["For the Beauty of the Earth"],"XC5eViIlsA4":["Because He Lives","He Lives"],"Rz68_n4e6As":["Joyful, Joyful, We Adore Thee"],"TeVEVBNXPvE":["Standing on the Promises"],"ATP2daNUCeg":["Come, Thou Long-Expected Jesus"],"JBOHViB7bRc":["Blessed Be Your Name"],"44a2hV90RdM":["All Creatures of Our God and King"],"xgMsV3WaOy0":["Come Thou Fount of Every Blessing"],"SKduH7jOoWM":["All Hail the Power of Jesus' Name"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 </script>

@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={};
+var SG={"FVcgygvqRTk":["Praise to the Lord, the Almighty","Joyful, Joyful, We Adore Thee","Doxology"],"eChe2KvKkY0":["Before the Throne of God Above"],"oCaAoFL9UpQ":["How Deep the Father's Love for Us"],"PRl0XSdkvSk":["Doxology"],"OHv2K5-z-6Q":["Doxology"],"hw5jx3He4yI":["O Praise the Name (Anástasis)","Crown Him with Many Crowns","Living Hope"],"ZiWkoJ4e820":["Nothing but the Blood","Jesus Paid It All","It Is Well with My Soul"],"xpzoP4vlBT4":["Great Are You Lord","Yet Not I but Through Christ in Me"],"BktcrfgJwuQ":["Take My Life and Let It Be","O Praise the Name (Anástasis)"],"U9DUMz9HoJ0":["Holy, Holy, Holy"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 
